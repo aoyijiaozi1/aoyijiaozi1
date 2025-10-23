@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+
+# Logs
+logs/
+*.log
+
+# Virtual env
+.venv/
+venv/
+.env
+.env.*
+
+# Datasets and runs
+sprinkler-seg/datasets/**
+!/sprinkler-seg/datasets/sprinkler/images/**/.gitkeep
+!/sprinkler-seg/datasets/sprinkler/labels/**/.gitkeep
+runs/
+weights/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
