@@ -1,0 +1,13 @@
+# YOLO segmentation dataset config
+# Classes: 1 (sprinkler_state) with two states via separate classes
+# If you prefer a single class + attribute, keep 1 class and postprocess.
+
+path: ../datasets/sprinkler  # dataset root relative to this file
+train: images/train          # train images
+val: images/val              # val images
+test: images/test            # test images (optional)
+
+# Option A: two classes (open/closed)
+names: ["sprinkler_open", "sprinkler_closed"]
+
+task: segment
